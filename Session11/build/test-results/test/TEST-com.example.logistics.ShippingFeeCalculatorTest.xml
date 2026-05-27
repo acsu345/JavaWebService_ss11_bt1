@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.logistics.ShippingFeeCalculatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-27T01:35:01.720Z" hostname="LAPTOP-AF0V7FTO" time="0.149">
+  <properties/>
+  <testcase name="testSmallWeightAndShortDistance()" classname="com.example.logistics.ShippingFeeCalculatorTest" time="0.104"/>
+  <testcase name="testIntegerWeightAndMediumDistance()" classname="com.example.logistics.ShippingFeeCalculatorTest" time="0.008"/>
+  <testcase name="testBoundaryDistances()" classname="com.example.logistics.ShippingFeeCalculatorTest" time="0.001"/>
+  <testcase name="testInvalidInputs()" classname="com.example.logistics.ShippingFeeCalculatorTest" time="0.006"/>
+  <testcase name="testDecimalWeightAndLongDistance()" classname="com.example.logistics.ShippingFeeCalculatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
